@@ -1,0 +1,152 @@
+{
+  "fps": 30,
+  "duration_s": 30.0,
+  "speed_m_min": 60,
+  "mm_per_px": 0.7,
+  "width_m": 1.71,
+  "roll_length_m": 30.0,
+  "rules": {
+    "grade_a_max": 20,
+    "grade_b_max": 40
+  },
+  "defects": [
+    {
+      "id": 1,
+      "t": 3.8,
+      "metre": 3.8,
+      "class_id": 2,
+      "class_name": "stain",
+      "score": 0.86,
+      "length_mm": 31.5,
+      "points": 1,
+      "x_m": 0.62
+    },
+    {
+      "id": 2,
+      "t": 6.5,
+      "metre": 6.5,
+      "class_id": 4,
+      "class_name": "knot",
+      "score": 0.74,
+      "length_mm": 9.0,
+      "points": 1,
+      "x_m": 0.31
+    },
+    {
+      "id": 3,
+      "t": 9.2,
+      "metre": 9.2,
+      "class_id": 14,
+      "class_name": "starch-spot",
+      "score": 0.69,
+      "length_mm": 42.0,
+      "points": 1,
+      "x_m": 1.22
+    },
+    {
+      "id": 4,
+      "t": 11.6,
+      "metre": 11.6,
+      "class_id": 1,
+      "class_name": "hole",
+      "score": 0.91,
+      "length_mm": 14.0,
+      "points": 1,
+      "x_m": 0.95
+    },
+    {
+      "id": 5,
+      "t": 15.0,
+      "metre": 15.0,
+      "class_id": 10,
+      "class_name": "broken-warp",
+      "score": 0.78,
+      "length_mm": 118.0,
+      "points": 2,
+      "x_m": 1.48
+    },
+    {
+      "id": 6,
+      "t": 17.4,
+      "metre": 17.4,
+      "class_id": 19,
+      "class_name": "abrasion-mark",
+      "score": 0.63,
+      "length_mm": 64.0,
+      "points": 1,
+      "x_m": 0.44
+    },
+    {
+      "id": 7,
+      "t": 19.8,
+      "metre": 19.8,
+      "class_id": 9,
+      "class_name": "loose-warp",
+      "score": 0.71,
+      "length_mm": 135.0,
+      "points": 2,
+      "x_m": 1.05
+    },
+    {
+      "id": 8,
+      "t": 22.1,
+      "metre": 22.1,
+      "class_id": 2,
+      "class_name": "stain",
+      "score": 0.88,
+      "length_mm": 262.0,
+      "points": 4,
+      "x_m": 0.78
+    },
+    {
+      "id": 9,
+      "t": 24.6,
+      "metre": 24.6,
+      "class_id": 7,
+      "class_name": "hairball",
+      "score": 0.58,
+      "length_mm": 6.5,
+      "points": 1,
+      "x_m": 1.36
+    },
+    {
+      "id": 10,
+      "t": 26.3,
+      "metre": 26.3,
+      "class_id": 18,
+      "class_name": "density-band",
+      "score": 0.67,
+      "length_mm": 1640.0,
+      "points": 4,
+      "x_m": 0.85
+    },
+    {
+      "id": 11,
+      "t": 28.0,
+      "metre": 28.0,
+      "class_id": 4,
+      "class_name": "knot",
+      "score": 0.66,
+      "length_mm": 11.0,
+      "points": 1,
+      "x_m": 0.22
+    },
+    {
+      "id": 12,
+      "t": 29.2,
+      "metre": 29.2,
+      "class_id": 12,
+      "class_name": "coarse-weft",
+      "score": 0.61,
+      "length_mm": 171.0,
+      "points": 3,
+      "x_m": 1.12
+    }
+  ],
+  "summary": {
+    "defects": 12,
+    "points": 22,
+    "points_per_100yd2": 35.9,
+    "grade": "B"
+  }
+}

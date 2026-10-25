@@ -1,0 +1,254 @@
+{
+  "s01": {
+    "width": 2446,
+    "height": 1000,
+    "adapted": false,
+    "latency_ms": null,
+    "provider": "mock",
+    "image_url": "/samples/s01.jpg",
+    "detections": [
+      {
+        "id": 0,
+        "class_id": 2,
+        "class_name": "stain",
+        "score": 0.84,
+        "box": [
+          1180,
+          380,
+          1330,
+          478
+        ]
+      },
+      {
+        "id": 1,
+        "class_id": 2,
+        "class_name": "stain",
+        "score": 0.22,
+        "box": [
+          402,
+          702,
+          436,
+          728
+        ]
+      },
+      {
+        "id": 2,
+        "class_id": 4,
+        "class_name": "knot",
+        "score": 0.09,
+        "box": [
+          1960,
+          120,
+          1978,
+          138
+        ]
+      }
+    ]
+  },
+  "s02": {
+    "width": 2446,
+    "height": 1000,
+    "adapted": false,
+    "latency_ms": null,
+    "provider": "mock",
+    "image_url": "/samples/s02.jpg",
+    "detections": [
+      {
+        "id": 0,
+        "class_id": 1,
+        "class_name": "hole",
+        "score": 0.91,
+        "box": [
+          1612,
+          455,
+          1640,
+          486
+        ]
+      },
+      {
+        "id": 1,
+        "class_id": 7,
+        "class_name": "hairball",
+        "score": 0.31,
+        "box": [
+          600,
+          200,
+          622,
+          222
+        ]
+      },
+      {
+        "id": 2,
+        "class_id": 16,
+        "class_name": "star-skip",
+        "score": 0.12,
+        "box": [
+          2100,
+          640,
+          2150,
+          700
+        ]
+      }
+    ]
+  },
+  "s03": {
+    "width": 2446,
+    "height": 1000,
+    "adapted": false,
+    "latency_ms": null,
+    "provider": "mock",
+    "image_url": "/samples/s03.jpg",
+    "detections": [
+      {
+        "id": 0,
+        "class_id": 10,
+        "class_name": "broken-warp",
+        "score": 0.78,
+        "box": [
+          880,
+          40,
+          896,
+          960
+        ]
+      },
+      {
+        "id": 1,
+        "class_id": 8,
+        "class_name": "coarse-warp",
+        "score": 0.18,
+        "box": [
+          1500,
+          100,
+          1512,
+          520
+        ]
+      }
+    ]
+  },
+  "s04": {
+    "width": 2446,
+    "height": 1000,
+    "adapted": false,
+    "latency_ms": null,
+    "provider": "mock",
+    "image_url": "/samples/s04.jpg",
+    "detections": [
+      {
+        "id": 0,
+        "class_id": 4,
+        "class_name": "knot",
+        "score": 0.74,
+        "box": [
+          1520,
+          610,
+          1547,
+          637
+        ]
+      },
+      {
+        "id": 1,
+        "class_id": 4,
+        "class_name": "knot",
+        "score": 0.41,
+        "box": [
+          430,
+          260,
+          452,
+          283
+        ]
+      },
+      {
+        "id": 2,
+        "class_id": 15,
+        "class_name": "warping-knot",
+        "score": 0.15,
+        "box": [
+          1900,
+          820,
+          1930,
+          850
+        ]
+      }
+    ]
+  },
+  "s05": {
+    "width": 2446,
+    "height": 1000,
+    "adapted": false,
+    "latency_ms": null,
+    "provider": "mock",
+    "image_url": "/samples/s05.jpg",
+    "detections": [
+      {
+        "id": 0,
+        "class_id": 14,
+        "class_name": "starch-spot",
+        "score": 0.69,
+        "box": [
+          700,
+          300,
+          790,
+          372
+        ]
+      },
+      {
+        "id": 1,
+        "class_id": 2,
+        "class_name": "stain",
+        "score": 0.27,
+        "box": [
+          1700,
+          520,
+          1760,
+          560
+        ]
+      }
+    ]
+  },
+  "s06": {
+    "width": 2446,
+    "height": 1000,
+    "adapted": false,
+    "latency_ms": null,
+    "provider": "mock",
+    "image_url": "/samples/s06.jpg",
+    "detections": [
+      {
+        "id": 0,
+        "class_id": 18,
+        "class_name": "density-band",
+        "score": 0.67,
+        "box": [
+          0,
+          420,
+          2446,
+          520
+        ]
+      },
+      {
+        "id": 1,
+        "class_id": 19,
+        "class_name": "abrasion-mark",
+        "score": 0.36,
+        "box": [
+          1800,
+          150,
+          1960,
+          190
+        ]
+      },
+      {
+        "id": 2,
+        "class_id": 20,
+        "class_name": "misc-weave",
+        "score": 0.08,
+        "box": [
+          300,
+          800,
+          420,
+          860
+        ]
+      }
+    ]
+  }
+}

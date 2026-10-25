@@ -1,0 +1,277 @@
+{
+ "provider": "CUDAExecutionProvider",
+ "images": 72,
+ "defect_images": 66,
+ "normal_images": 6,
+ "gt_boxes": 81,
+ "latency_ms_median": 472.2,
+ "by_threshold": {
+  "0.10": {
+   "gt_found_iou30": 34,
+   "gt_found_iou50": 33,
+   "defect_images_flagged": 48,
+   "normal_images_flagged": 1,
+   "unmatched_predictions_on_defect_images": 54,
+   "per_class_found_iou30": {
+    "hole": [
+     8,
+     8
+    ],
+    "stain": [
+     0,
+     9
+    ],
+    "three-silk": [
+     3,
+     4
+    ],
+    "knot": [
+     0,
+     3
+    ],
+    "flower-board-skip": [
+     4,
+     4
+    ],
+    "hundred-feet": [
+     0,
+     3
+    ],
+    "hairball": [
+     3,
+     3
+    ],
+    "coarse-warp": [
+     2,
+     5
+    ],
+    "loose-warp": [
+     0,
+     3
+    ],
+    "broken-warp": [
+     1,
+     3
+    ],
+    "hanging-warp": [
+     0,
+     3
+    ],
+    "coarse-weft": [
+     0,
+     5
+    ],
+    "weft-shrink": [
+     3,
+     3
+    ],
+    "starch-spot": [
+     3,
+     3
+    ],
+    "warping-knot": [
+     0,
+     5
+    ],
+    "star-skip": [
+     2,
+     3
+    ],
+    "broken-spandex": [
+     2,
+     3
+    ],
+    "density-band": [
+     0,
+     3
+    ],
+    "abrasion-mark": [
+     3,
+     4
+    ],
+    "misc-weave": [
+     0,
+     4
+    ]
+   }
+  },
+  "0.20": {
+   "gt_found_iou30": 22,
+   "gt_found_iou50": 22,
+   "defect_images_flagged": 32,
+   "normal_images_flagged": 0,
+   "unmatched_predictions_on_defect_images": 19,
+   "per_class_found_iou30": {
+    "hole": [
+     7,
+     8
+    ],
+    "stain": [
+     0,
+     9
+    ],
+    "three-silk": [
+     3,
+     4
+    ],
+    "knot": [
+     0,
+     3
+    ],
+    "flower-board-skip": [
+     0,
+     4
+    ],
+    "hundred-feet": [
+     0,
+     3
+    ],
+    "hairball": [
+     1,
+     3
+    ],
+    "coarse-warp": [
+     1,
+     5
+    ],
+    "loose-warp": [
+     0,
+     3
+    ],
+    "broken-warp": [
+     0,
+     3
+    ],
+    "hanging-warp": [
+     0,
+     3
+    ],
+    "coarse-weft": [
+     0,
+     5
+    ],
+    "weft-shrink": [
+     1,
+     3
+    ],
+    "starch-spot": [
+     2,
+     3
+    ],
+    "warping-knot": [
+     0,
+     5
+    ],
+    "star-skip": [
+     2,
+     3
+    ],
+    "broken-spandex": [
+     2,
+     3
+    ],
+    "density-band": [
+     0,
+     3
+    ],
+    "abrasion-mark": [
+     3,
+     4
+    ],
+    "misc-weave": [
+     0,
+     4
+    ]
+   }
+  },
+  "0.30": {
+   "gt_found_iou30": 17,
+   "gt_found_iou50": 17,
+   "defect_images_flagged": 19,
+   "normal_images_flagged": 0,
+   "unmatched_predictions_on_defect_images": 4,
+   "per_class_found_iou30": {
+    "hole": [
+     7,
+     8
+    ],
+    "stain": [
+     0,
+     9
+    ],
+    "three-silk": [
+     2,
+     4
+    ],
+    "knot": [
+     0,
+     3
+    ],
+    "flower-board-skip": [
+     0,
+     4
+    ],
+    "hundred-feet": [
+     0,
+     3
+    ],
+    "hairball": [
+     1,
+     3
+    ],
+    "coarse-warp": [
+     0,
+     5
+    ],
+    "loose-warp": [
+     0,
+     3
+    ],
+    "broken-warp": [
+     0,
+     3
+    ],
+    "hanging-warp": [
+     0,
+     3
+    ],
+    "coarse-weft": [
+     0,
+     5
+    ],
+    "weft-shrink": [
+     0,
+     3
+    ],
+    "starch-spot": [
+     2,
+     3
+    ],
+    "warping-knot": [
+     0,
+     5
+    ],
+    "star-skip": [
+     1,
+     3
+    ],
+    "broken-spandex": [
+     1,
+     3
+    ],
+    "density-band": [
+     0,
+     3
+    ],
+    "abrasion-mark": [
+     3,
+     4
+    ],
+    "misc-weave": [
+     0,
+     4
+    ]
+   }
+  }
+ }
+}

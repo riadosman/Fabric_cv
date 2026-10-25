@@ -1,0 +1,122 @@
+[
+ {
+  "id": "s01",
+  "title": "Hole",
+  "url": "/samples/s01.jpg",
+  "thumb": "/samples/thumbs/s01.jpg",
+  "width": 2446,
+  "height": 1000,
+  "file": "s01.jpg",
+  "source_file": "01-hole-3.jpg"
+ },
+ {
+  "id": "s02",
+  "title": "Starch spot",
+  "url": "/samples/s02.jpg",
+  "thumb": "/samples/thumbs/s02.jpg",
+  "width": 2446,
+  "height": 1000,
+  "file": "s02.jpg",
+  "source_file": "14-starch-spot-1.jpg"
+ },
+ {
+  "id": "s03",
+  "title": "Abrasion mark",
+  "url": "/samples/s03.jpg",
+  "thumb": "/samples/thumbs/s03.jpg",
+  "width": 2446,
+  "height": 1000,
+  "file": "s03.jpg",
+  "source_file": "19-abrasion-mark-3.jpg"
+ },
+ {
+  "id": "s04",
+  "title": "Broken spandex",
+  "url": "/samples/s04.jpg",
+  "thumb": "/samples/thumbs/s04.jpg",
+  "width": 2446,
+  "height": 1000,
+  "file": "s04.jpg",
+  "source_file": "17-broken-spandex-3.jpg"
+ },
+ {
+  "id": "s05",
+  "title": "Hairball",
+  "url": "/samples/s05.jpg",
+  "thumb": "/samples/thumbs/s05.jpg",
+  "width": 2446,
+  "height": 1000,
+  "file": "s05.jpg",
+  "source_file": "07-hairball-3.jpg"
+ },
+ {
+  "id": "s06",
+  "title": "Hole",
+  "url": "/samples/s06.jpg",
+  "thumb": "/samples/thumbs/s06.jpg",
+  "width": 2446,
+  "height": 1000,
+  "file": "s06.jpg",
+  "source_file": "01-hole-6.jpg"
+ },
+ {
+  "id": "s07",
+  "title": "Three silk",
+  "url": "/samples/s07.jpg",
+  "thumb": "/samples/thumbs/s07.jpg",
+  "width": 2446,
+  "height": 1000,
+  "file": "s07.jpg",
+  "source_file": "03-three-silk-3.jpg"
+ },
+ {
+  "id": "s08",
+  "title": "Star skip",
+  "url": "/samples/s08.jpg",
+  "thumb": "/samples/thumbs/s08.jpg",
+  "width": 2446,
+  "height": 1000,
+  "file": "s08.jpg",
+  "source_file": "16-star-skip-3.jpg"
+ },
+ {
+  "id": "s09",
+  "title": "Weft shrink",
+  "url": "/samples/s09.jpg",
+  "thumb": "/samples/thumbs/s09.jpg",
+  "width": 2446,
+  "height": 1000,
+  "file": "s09.jpg",
+  "source_file": "13-weft-shrink-2.jpg"
+ },
+ {
+  "id": "s10",
+  "title": "Coarse warp",
+  "url": "/samples/s10.jpg",
+  "thumb": "/samples/thumbs/s10.jpg",
+  "width": 2446,
+  "height": 1000,
+  "file": "s10.jpg",
+  "source_file": "08-coarse-warp-2.jpg"
+ },
+ {
+  "id": "s11",
+  "title": "Faint stain (lower the threshold to 0.10)",
+  "url": "/samples/s11.jpg",
+  "thumb": "/samples/thumbs/s11.jpg",
+  "width": 2446,
+  "height": 1000,
+  "file": "s11.jpg",
+  "source_file": "02-stain-3.jpg"
+ },
+ {
+  "id": "s12",
+  "title": "Defect-free fabric",
+  "url": "/samples/s12.jpg",
+  "thumb": "/samples/thumbs/s12.jpg",
+  "width": 2446,
+  "height": 1000,
+  "file": "s12.jpg",
+  "source_file": "00-normal-1.jpg"
+ }
+]

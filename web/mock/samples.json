@@ -1,0 +1,50 @@
+[
+  {
+    "id": "s01",
+    "title": "Oil stain",
+    "url": "/samples/s01.jpg",
+    "thumb": "/samples/thumbs/s01.jpg",
+    "width": 2446,
+    "height": 1000
+  },
+  {
+    "id": "s02",
+    "title": "Hole",
+    "url": "/samples/s02.jpg",
+    "thumb": "/samples/thumbs/s02.jpg",
+    "width": 2446,
+    "height": 1000
+  },
+  {
+    "id": "s03",
+    "title": "Broken warp",
+    "url": "/samples/s03.jpg",
+    "thumb": "/samples/thumbs/s03.jpg",
+    "width": 2446,
+    "height": 1000
+  },
+  {
+    "id": "s04",
+    "title": "Knots",
+    "url": "/samples/s04.jpg",
+    "thumb": "/samples/thumbs/s04.jpg",
+    "width": 2446,
+    "height": 1000
+  },
+  {
+    "id": "s05",
+    "title": "Starch spot",
+    "url": "/samples/s05.jpg",
+    "thumb": "/samples/thumbs/s05.jpg",
+    "width": 2446,
+    "height": 1000
+  },
+  {
+    "id": "s06",
+    "title": "Density band",
+    "url": "/samples/s06.jpg",
+    "thumb": "/samples/thumbs/s06.jpg",
+    "width": 2446,
+    "height": 1000
+  }
+]

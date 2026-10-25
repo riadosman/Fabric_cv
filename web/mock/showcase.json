@@ -1,0 +1,19 @@
+{
+  "hero_broll": null,
+  "videos": [
+    {
+      "id": "line1",
+      "title": "Finishing line — 60 m/min (simulated)",
+      "src": null,
+      "poster": null,
+      "timeline": "mock/line1.json"
+    },
+    {
+      "id": "line2",
+      "title": "Second roll — 45 m/min (simulated)",
+      "src": null,
+      "poster": null,
+      "timeline": "mock/line2.json"
+    }
+  ]
+}

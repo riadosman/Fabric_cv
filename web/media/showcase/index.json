@@ -1,0 +1,31 @@
+{
+ "videos": [
+  {
+   "id": "roll-b",
+   "title": "Problem batch: 20 m/min (simulated)",
+   "src": "/media/showcase/roll-b.mp4",
+   "poster": "/media/showcase/roll-b.jpg",
+   "timeline": "/media/showcase/roll-b.json",
+   "description": "A short problem batch: holes, a starch spot and abrasion marks push the roll straight to Reject.",
+   "duration_s": 26.2
+  },
+  {
+   "id": "roll-a",
+   "title": "Clean run: 40 m/min (simulated)",
+   "src": "/media/showcase/roll-a.mp4",
+   "poster": "/media/showcase/roll-a.jpg",
+   "timeline": "/media/showcase/roll-a.json",
+   "description": "A clean 19 m run with three small defects: the roll ships as grade A.",
+   "duration_s": 29.35
+  },
+  {
+   "id": "shift-1",
+   "title": "Full shift replay: 50 m at 20 m/min (simulated)",
+   "src": "/media/showcase/shift-1.mp4",
+   "poster": "/media/showcase/shift-1.jpg",
+   "timeline": "/media/showcase/shift-1.json",
+   "description": "A 50 m roll replayed at line speed (simulated scenario). It starts clean, single defects appear mid-roll, then abrasion marks and holes start repeating near the end and the roll is rejected before it is wound.",
+   "duration_s": 152.2
+  }
+ ]
+}

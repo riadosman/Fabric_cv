@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- The brand name is set in assets/config.js (BRAND_NAME) and filled into [data-brand] elements and the title. -->
+  <title>See every defect before it's rolled · AI fabric inspection</title>
+  <meta name="description" content="AI visual inspection at the end of the textile line: every metre, full width, 20 defect classes, a roll map and automatic 4-point roll grading.">
+  <meta name="theme-color" content="#060a13">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1.5' y='1.5' width='29' height='29' rx='8' fill='%230b1626' stroke='%232ee6e0' stroke-width='2'/%3E%3Cpath d='M9 9v14M16 9v14M23 9v14' stroke='%23365778' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M5 16h22' stroke='%232ee6e0' stroke-width='2.4'/%3E%3Ccircle cx='22' cy='11' r='2.6' fill='%23ff8a3d'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="module" src="assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============================================================ NAV -->
+  <header class="site-nav" id="top">
+    <div class="container nav-inner">
+      <a class="logo" href="#top" data-brand-label="home">
+        <svg class="logo-mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="lg-nav" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#2ee6e0"/>
+              <stop offset="1" stop-color="#5b8cff"/>
+            </linearGradient>
+          </defs>
+          <rect x="1.5" y="1.5" width="29" height="29" rx="8" fill="#0b1626" stroke="url(#lg-nav)" stroke-width="1.6"/>
+          <path d="M9 8v16M16 8v16M23 8v16" stroke="#2c4868" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M7 11.5h18M7 20.5h18" stroke="#1f3550" stroke-width="1.4" stroke-linecap="round"/>
+          <path d="M4.5 16h23" stroke="url(#lg-nav)" stroke-width="2.2" stroke-linecap="round"/>
+          <circle cx="22" cy="11.5" r="2.6" fill="#ff8a3d"/>
+        </svg>
+        <span class="logo-word" data-brand></span>
+      </a>
+      <nav class="nav-menu-wrap" aria-label="Primary">
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+          <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
+        </button>
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="#live-line">Live line</a></li>
+          <li><a href="#try-it">Try it</a></li>
+          <li><a href="#library">Defect library</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#pilot">Pilot</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary btn-sm nav-cta" href="#pilot">Book a pilot</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ========================================================== HERO -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <div class="hero-fabric"></div>
+        <video class="hero-video" muted loop playsinline preload="metadata" tabindex="-1"></video>
+        <div class="hero-shade"></div>
+        <div class="hero-cloth">
+          <div class="cloth-flow">
+            <span class="cloth-box cb1" data-label="Stain 0.86"></span>
+            <span class="cloth-box cb2" data-label="Knot 0.74"></span>
+            <span class="cloth-box cb3" data-label="Broken warp 0.78"></span>
+            <span class="cloth-box cb1 dup" data-label="Stain 0.86"></span>
+            <span class="cloth-box cb2 dup" data-label="Knot 0.74"></span>
+            <span class="cloth-box cb3 dup" data-label="Broken warp 0.78"></span>
+          </div>
+        </div>
+        <div class="hero-grid"></div>
+        <div class="hero-scan"></div>
+        <div class="hud hud-tl"><span class="rec-dot"></span>INSPECTING · FULL WIDTH</div>
+        <div class="hud hud-br">NATIVE RESOLUTION · 20 CLASSES</div>
+        <span class="corner c-tl"></span><span class="corner c-tr"></span><span class="corner c-bl"></span><span class="corner c-br"></span>
+      </div>
+      <div class="container hero-content">
+        <p class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span>AI visual inspection at the winder</p>
+        <h1 id="hero-title">See every defect <span class="grad-text">before it's rolled.</span></h1>
+        <p class="lead"><span data-brand></span> inspects the full width of every metre at the end of your line, just before the fabric is wound. Stains, holes, knots, broken warp and 16 more defect classes are boxed, placed on a roll map and scored on the 4-point system, so every roll leaves with a grade, not a guess.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary btn-lg" href="#live-line">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
+            Watch it inspect
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#try-it">Test your fabric</a>
+        </div>
+        <ul class="trust-strip" aria-label="Key capabilities">
+          <li><span class="ts-dot" aria-hidden="true"></span>20 defect classes</li>
+          <li><span class="ts-dot" aria-hidden="true"></span>Native-resolution AI</li>
+          <li><span class="ts-dot" aria-hidden="true"></span>Roll-level 4-point grading</li>
+          <li><span class="ts-dot" aria-hidden="true"></span>Runs on an edge GPU at the winder</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========================================================= VALUE -->
+    <section class="section" id="value" aria-labelledby="value-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Why inspect at the winder</p>
+          <h2 id="value-title">The last metre before the roll is the last cheap chance to catch a defect.</h2>
+          <p class="section-lead">Once a roll ships, a defect stops being a quality note and becomes a claim. Here is what the industry reports about doing it by eye.</p>
+        </header>
+        <div class="stat-grid">
+          <article class="stat-card glass reveal">
+            <p class="stat-kicker">Manual inspection pace</p>
+            <p class="stat-num"><span data-count="20" data-from="5" data-prefix="5–">5–20</span><small> m/min</small></p>
+            <p class="stat-text">Typical speed of human inspection on an inspection frame.</p>
+            <a class="source" href="https://scitepress.org/Papers/2015/60278/pdf/index.html" target="_blank" rel="noopener noreferrer">Source: SCITEPRESS, 2015</a>
+          </article>
+          <article class="stat-card glass reveal">
+            <p class="stat-kicker">Detection rate</p>
+            <div class="stat-versus">
+              <p class="stat-num stat-num-dim"><span data-count="65" data-prefix="~" data-suffix="%">~65%</span><small>human inspectors</small></p>
+              <p class="stat-num stat-num-accent"><span data-count="98" data-prefix="&gt;" data-suffix="%">&gt;98%</span><small>automated vision</small></p>
+            </div>
+            <p class="stat-text">Vendor-reported industry figures, not measurements of this demo.</p>
+            <a class="source" href="https://www.textileworld.com/textile-world/2023/11/shelton-vision-pushes-the-needle-on-ai-assisted-quality-control/" target="_blank" rel="noopener noreferrer">Source: Shelton Vision in Textile World, 2023</a>
+          </article>
+          <article class="stat-card glass reveal">
+            <p class="stat-kicker">One miss, whole roll</p>
+            <p class="stat-num stat-num-alert">4<small> points</small></p>
+            <p class="stat-text">Buyers grade each roll on points per 100 square yards. A single stain longer than 9 inches scores the maximum 4 points, and on a short roll that alone can drop it a grade.</p>
+          </article>
+          <article class="stat-card glass reveal">
+            <p class="stat-kicker">Claims cost more than catches</p>
+            <p class="stat-num stat-num-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="44" height="44" focusable="false"><path d="M8 34l10-10 7 7 15-15" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M31 16h9v9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </p>
+            <p class="stat-text">Found at the winder, a defect is a cut mark or a note on the roll map. Found by your customer, it becomes a claim, a return or a discount on the next order.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================== LIVE LINE -->
+    <section class="section section-line" id="live-line" aria-labelledby="line-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Live line simulation</p>
+          <h2 id="line-title">Watch a roll get inspected, metre by metre.</h2>
+          <p class="section-lead">Every defect the camera sees lands in the feed, on the roll map and in the grade, in sync with the video. Click any defect to jump to it.</p>
+        </header>
+
+        <div class="line-tabs" id="line-tabs" role="tablist" aria-label="Showcase videos" hidden></div>
+        <p class="line-single-title" id="line-single-title" hidden></p>
+
+        <div class="line-grid reveal" id="line-panel-region">
+          <div class="player glass">
+            <div class="player-stage" id="player-stage">
+              <video id="line-video" muted playsinline preload="metadata" hidden aria-label="Showcase inspection video"></video>
+              <canvas id="line-sim" hidden role="img" aria-label="Simulated line view: fabric moving past the inspection camera with detected defects boxed"></canvas>
+              <div class="player-overlay" id="player-overlay" data-kind="loading">
+                <span class="po-spinner" aria-hidden="true"></span>
+                <span class="po-text">Loading…</span>
+              </div>
+              <span class="corner c-tl" aria-hidden="true"></span><span class="corner c-tr" aria-hidden="true"></span>
+              <span class="corner c-bl" aria-hidden="true"></span><span class="corner c-br" aria-hidden="true"></span>
+            </div>
+            <div class="player-controls">
+              <button class="icon-btn btn-play" id="btn-play" type="button" aria-label="Play" disabled>
+                <svg class="i-play" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
+                <svg class="i-pause" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg>
+              </button>
+              <button class="icon-btn" id="btn-restart" type="button" aria-label="Restart from the beginning" disabled>
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M4 4.5v4.5h4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <input class="scrub" id="scrub" type="range" min="0" max="30" step="0.01" value="0" aria-label="Video position" disabled>
+              <span class="time" id="time-readout">0:00 / 0:00</span>
+            </div>
+            <p class="player-note" id="player-note" hidden></p>
+          </div>
+
+          <aside class="line-panel glass" aria-label="Live inspection panel">
+            <div class="counters">
+              <div class="counter">
+                <span class="c-label">Metres inspected</span>
+                <span class="c-value"><span id="c-metres">0.0</span><small> m</small></span>
+                <span class="c-sub" id="c-metres-of">of — m</span>
+              </div>
+              <div class="counter">
+                <span class="c-label">Defects found</span>
+                <span class="c-value c-value-alert" id="c-defects">0</span>
+                <span class="c-sub" id="c-points">0 points</span>
+              </div>
+              <div class="counter">
+                <span class="c-label">Points / 100 yd²</span>
+                <span class="c-value" id="c-ppu">0.0</span>
+                <span class="gauge" id="ppu-gauge" data-grade="pending" aria-hidden="true"><span class="gauge-fill"></span><span class="gauge-mark gm-a"></span><span class="gauge-mark gm-b"></span></span>
+              </div>
+              <div class="counter grade-card" id="grade-card" data-grade="pending">
+                <span class="c-label">Roll grade</span>
+                <span class="grade-value" id="c-grade">—</span>
+                <span class="c-sub" id="c-grade-note">Waiting for the timeline</span>
+              </div>
+            </div>
+            <p class="rules-note" id="rules-note"></p>
+            <div class="feed-head">
+              <h3>Defect feed</h3>
+              <span class="pill" id="feed-count" aria-label="Defects in feed">0</span>
+            </div>
+            <ol class="feed" id="feed" aria-label="Detected defects, newest first"></ol>
+            <p class="feed-empty" id="feed-empty">No defects yet. The fabric so far is clean.</p>
+          </aside>
+
+          <div class="rollmap glass">
+            <div class="rm-head">
+              <h3>Roll map</h3>
+              <span class="rm-meta" id="rm-meta"></span>
+            </div>
+            <div class="rm-body">
+              <span class="rm-axis" aria-hidden="true">width</span>
+              <div class="rm-track" id="rm-track" title="Click to jump to a position on the roll">
+                <div class="rm-inspected" id="rm-inspected"></div>
+                <div class="rm-beam" id="rm-beam"></div>
+                <div class="rm-markers" id="rm-markers"></div>
+              </div>
+            </div>
+            <div class="rm-ticks" id="rm-ticks" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="line-actions reveal">
+          <button class="btn btn-ghost" id="btn-csv" type="button" disabled>
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Download roll report (CSV)
+          </button>
+          <a class="btn btn-primary" id="btn-live-view" href="live.html">Open the full live view →</a>
+          <p class="fine">Line speed, roll length and grade in this simulation are illustrative.</p>
+        </div>
+        <p class="visually-hidden" aria-live="polite" id="grade-live"></p>
+      </div>
+    </section>
+
+    <!-- ======================================================== TRY IT -->
+    <section class="section" id="try-it" aria-labelledby="try-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Try it yourself</p>
+          <h2 id="try-title">Run the model on a fabric image.</h2>
+          <p class="section-lead">Pick a loom-camera sample or drop in your own photo. Boxes, classes and confidence scores come straight from the detector.</p>
+          <p class="engine-chip" id="engine-chip" data-state="loading"><span class="dot" aria-hidden="true"></span><span id="engine-text">Connecting to the inspection engine…</span></p>
+        </header>
+
+        <div class="try-grid reveal">
+          <div class="try-controls glass">
+            <h3 class="panel-title">Sample images</h3>
+            <div class="sample-grid" id="sample-grid"></div>
+
+            <h3 class="panel-title">Or test your own fabric</h3>
+            <label class="dropzone" id="dropzone">
+              <input class="visually-hidden" id="file-input" type="file" accept="image/jpeg,image/png,.jpg,.jpeg,.png">
+              <svg class="dz-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="M12 15V4m0 0L7.5 8.5M12 4l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.5 14.5v3a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <span class="dz-title">Drop a JPG or PNG here</span>
+              <span class="dz-sub">or <span class="dz-link">browse your files</span> · up to 20 MB</span>
+            </label>
+
+            <div class="slider-block">
+              <div class="slider-head">
+                <label for="conf">Confidence threshold</label>
+                <output id="conf-out" for="conf">0.20</output>
+              </div>
+              <input class="range" id="conf" type="range" min="0.05" max="0.95" step="0.05" value="0.20">
+              <p class="hint">Filters the returned detections in your browser. The image is not sent again.</p>
+            </div>
+          </div>
+
+          <div class="try-result glass" id="try-result" aria-busy="false">
+            <div class="stage" id="try-stage">
+              <div class="stage-empty" id="stage-empty">
+                <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true" focusable="false"><rect x="6" y="10" width="36" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M6 24h36" stroke="currentColor" stroke-width="2" stroke-dasharray="3 3"/><rect x="26" y="15" width="9" height="7" rx="1.5" fill="none" stroke="#ff8a3d" stroke-width="2"/></svg>
+                <p>Choose a sample or drop an image to start the inspection.</p>
+              </div>
+              <canvas id="try-canvas" hidden role="img" aria-label="Inspected image with detected defects outlined"></canvas>
+              <div class="stage-loading" id="stage-loading" hidden>
+                <span class="sl-beam" aria-hidden="true"></span>
+                <span class="sl-text">Inspecting at native resolution…</span>
+              </div>
+            </div>
+            <div class="error-box" id="try-error" role="alert" hidden></div>
+            <div class="rchips" id="try-chips" hidden></div>
+            <p class="note note-adapted" id="note-adapted" hidden>Your photo was fitted into the 2446×1000 loom frame — the model was trained on loom-camera images, so results on other photos are indicative only.</p>
+            <p class="note note-mock" id="note-mock" hidden>Offline demo data: the image and boxes are illustrative placeholders, not real model output. Connect the backend to run the detector.</p>
+            <div class="table-wrap" id="table-wrap" hidden>
+              <table class="det-table">
+                <caption class="visually-hidden">Detected defects, highest confidence first</caption>
+                <thead>
+                  <tr><th scope="col">#</th><th scope="col">Defect</th><th scope="col">Confidence</th><th scope="col">Centre (px)</th><th scope="col">Size (px)</th></tr>
+                </thead>
+                <tbody id="det-body"></tbody>
+              </table>
+            </div>
+            <p class="visually-hidden" aria-live="polite" id="try-live"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================= LIBRARY -->
+    <section class="section" id="library" aria-labelledby="library-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Defect library</p>
+          <h2 id="library-title"><span id="library-count">20</span> defect classes, one model.</h2>
+          <p class="section-lead">The detector covers the 20 categories of the public Tianchi cloth-flaw benchmark, from knots a few millimetres wide to density bands that cross the full width. Swatches are illustrations, not real images.</p>
+        </header>
+        <div class="library" id="library-grid">
+          <p class="muted">Loading the defect library…</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================== HOW IT WORKS -->
+    <section class="section" id="how" aria-labelledby="how-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">How it works</p>
+          <h2 id="how-title">From camera to graded roll in four steps.</h2>
+        </header>
+        <ol class="steps">
+          <li class="step glass reveal">
+            <span class="step-num">01</span>
+            <span class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="30" height="30" focusable="false"><rect x="4" y="9" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M22 13.5l6-3.5v12l-6-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M2 27h28" stroke="#ff8a3d" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="2 3"/></svg>
+            </span>
+            <h3>Capture</h3>
+            <p>A line-scan camera spans the full fabric width at the winder and images every metre just before it is rolled.</p>
+          </li>
+          <li class="step glass reveal">
+            <span class="step-num">02</span>
+            <span class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="30" height="30" focusable="false"><rect x="3" y="7" width="26" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M11.7 7v18M20.3 7v18" stroke="currentColor" stroke-width="1.8"/><rect x="14" y="13" width="3" height="4" fill="#ff8a3d"/></svg>
+            </span>
+            <h3>Tile at native resolution</h3>
+            <p>Each frame is split into 3 full-height strips plus 1 global view, so defects as small as 20×27 px are never shrunk away.</p>
+          </li>
+          <li class="step glass reveal">
+            <span class="step-num">03</span>
+            <span class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="30" height="30" focusable="false"><rect x="5" y="7" width="15" height="13" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="3 2"/><rect x="11" y="12" width="15" height="13" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="3 2"/><rect x="8" y="9.5" width="15" height="13" rx="1.5" fill="none" stroke="#ff8a3d" stroke-width="2.2"/></svg>
+            </span>
+            <h3>Detect &amp; fuse</h3>
+            <p>YOLO11m finds defects in every tile, then weighted box fusion merges overlapping detections into one clean box per defect.</p>
+          </li>
+          <li class="step glass reveal">
+            <span class="step-num">04</span>
+            <span class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="30" height="30" focusable="false"><rect x="3" y="11" width="26" height="10" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="10" cy="14.5" r="1.8" fill="#ff8a3d"/><circle cx="19" cy="17.5" r="1.8" fill="#ff8a3d"/><path d="M16 4v4M16 24v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Grade &amp; report</h3>
+            <p>Every defect lands on the roll map in metres, is scored on the 4-point system and rolls up into an automatic grade, with alerts to the operator.</p>
+          </li>
+        </ol>
+
+        <div class="how-extras">
+          <figure class="bench glass reveal" aria-labelledby="bench-title">
+            <p class="eyebrow" id="bench-title">Benchmark · mAP@0.5 · 20-class Tianchi cloth-flaw</p>
+            <div class="bench-rows">
+              <div class="bench-row bench-row-us">
+                <span class="bench-label">This model</span>
+                <span class="bench-bar"><span style="--v: 49.9%"></span></span>
+                <span class="bench-val">0.499</span>
+              </div>
+              <div class="bench-row">
+                <span class="bench-label">Best previously published</span>
+                <span class="bench-bar"><span style="--v: 44.2%"></span></span>
+                <span class="bench-val">0.442</span>
+              </div>
+            </div>
+            <figcaption>
+              Reported by the model authors on a held-out fold. Prior best: Jin et al., 2025, <cite>Applied Sciences</cite> 15:3228.
+              mAP@0.5 is a standard object-detection score from 0 to 1. It is not a per-defect detection rate, and it has not been measured on your fabric.
+              <a href="https://huggingface.co/hazemaaa/fabric-defect-detection" target="_blank" rel="noopener noreferrer">Model card</a>
+            </figcaption>
+          </figure>
+
+          <div class="points glass reveal">
+            <p class="eyebrow">The 4-point system</p>
+            <h3>How each defect is scored</h3>
+            <table class="points-table">
+              <caption class="visually-hidden">Points per defect by length</caption>
+              <thead><tr><th scope="col">Defect length</th><th scope="col">Points</th></tr></thead>
+              <tbody>
+                <tr><td>up to 3 in (76 mm)</td><td><span class="pt-dots" data-p="1">1</span></td></tr>
+                <tr><td>3 – 6 in (76 – 152 mm)</td><td><span class="pt-dots" data-p="2">2</span></td></tr>
+                <tr><td>6 – 9 in (152 – 229 mm)</td><td><span class="pt-dots" data-p="3">3</span></td></tr>
+                <tr><td>over 9 in (229 mm)</td><td><span class="pt-dots" data-p="4">4</span></td></tr>
+              </tbody>
+            </table>
+            <p class="formula">Points per 100 yd² = total points × 3600 ÷ (width in inches × length in yards)</p>
+            <p class="fine">ASTM D5430-style scoring. Around 40 points per 100 yd² is a common acceptance limit, but your buyer sets the real one.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= PILOT -->
+    <section class="section" id="pilot" aria-labelledby="pilot-title">
+      <div class="container">
+        <div class="pilot glass reveal">
+          <div class="pilot-copy">
+            <p class="eyebrow">Pilot</p>
+            <h2 id="pilot-title">Start a 2-week pilot on one line.</h2>
+            <p class="section-lead">We set up inspection at one of your winders so you can compare it with your current inspection, on your own fabric.</p>
+            <div class="pilot-ctas">
+              <!-- Placeholder address: replace pilot@example.com with the real sales inbox before publishing. -->
+              <a class="btn btn-primary btn-lg" href="mailto:pilot@example.com?subject=Fabric%20inspection%20pilot">Book a pilot</a>
+              <a class="btn btn-ghost btn-lg" href="#try-it">Try it on your fabric first</a>
+            </div>
+          </div>
+          <div class="pilot-needs">
+            <h3>What we need from you</h3>
+            <ul class="checklist">
+              <li>
+                <span class="check" aria-hidden="true"><svg viewBox="0 0 20 20" width="16" height="16" focusable="false"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span><strong>One camera position at the winder.</strong> We agree the mounting point with your maintenance team.</span>
+              </li>
+              <li>
+                <span class="check" aria-hidden="true"><svg viewBox="0 0 20 20" width="16" height="16" focusable="false"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span><strong>Sample rolls with known defects.</strong> So we can measure what is caught and what is missed on your fabric.</span>
+              </li>
+              <li>
+                <span class="check" aria-hidden="true"><svg viewBox="0 0 20 20" width="16" height="16" focusable="false"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span><strong>Operator feedback.</strong> Your inspectors confirm or reject flagged defects during the pilot.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================== FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top" data-brand-label="back to top">
+          <svg class="logo-mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="lg-foot" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#2ee6e0"/>
+                <stop offset="1" stop-color="#5b8cff"/>
+              </linearGradient>
+            </defs>
+            <rect x="1.5" y="1.5" width="29" height="29" rx="8" fill="#0b1626" stroke="url(#lg-foot)" stroke-width="1.6"/>
+            <path d="M9 8v16M16 8v16M23 8v16" stroke="#2c4868" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M7 11.5h18M7 20.5h18" stroke="#1f3550" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M4.5 16h23" stroke="url(#lg-foot)" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="22" cy="11.5" r="2.6" fill="#ff8a3d"/>
+          </svg>
+          <span class="logo-word" data-brand></span>
+        </a>
+        <p class="muted">AI fabric inspection at the winder.</p>
+      </div>
+      <div class="footer-credits">
+        <h3>Credits</h3>
+        <p>Detection model by Khaled Awad, Hazem Shokr, Hazem Mohamed, Bassem Salah and Hossam Elnagar, a graduation project supervised by Dr. Tarek Ghonim. <a href="https://huggingface.co/hazemaaa/fabric-defect-detection" target="_blank" rel="noopener noreferrer">Model on Hugging Face</a>.</p>
+        <p>Dataset: Alibaba Tianchi, Guangdong Industrial Intelligent Manufacturing Cloth Flaw Detection, Round 1.</p>
+        <p><a href="live.html">Full live view</a> · <a href="/docs/SOURCES.md" target="_blank" rel="noopener">Media sources</a></p>
+      </div>
+      <aside class="disclosure" aria-labelledby="disclosure-title">
+        <h3 id="disclosure-title">Demo disclosure</h3>
+        <p>This is a demonstration, not a production system. The detector is a research model trained on a public benchmark dataset (Alibaba Tianchi cloth-flaw, Round 1). Line speeds and roll figures in the simulation are illustrative. Model weights are licensed AGPL-3.0 (Ultralytics YOLO11). Industry figures are third-party or vendor-reported, as labelled.</p>
+      </aside>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year>2026</span> <span data-brand></span>. Placeholder brand name.</p>
+      <a href="#top" class="to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="data-badge" id="data-badge" role="status" hidden title="The backend is not reachable or ?mock=1 is set, so the page shows bundled demo data.">
+    <span class="dot" aria-hidden="true"></span>Offline demo data
+    <button class="badge-close" id="data-badge-close" type="button" aria-label="Hide the offline demo data notice">×</button>
+  </div>
+</body>
+</html>

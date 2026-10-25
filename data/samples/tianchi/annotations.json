@@ -1,0 +1,1136 @@
+[
+ {
+  "file": "01-hole-1.jpg",
+  "original_file": "9c4e96faebe7c8f21335072221.jpg",
+  "defect_name_cn": "破洞",
+  "category_id": 1,
+  "category_name_en": "hole",
+  "yolo_class_index": 0,
+  "bbox": [
+   2002.48,
+   249.71,
+   2133.91,
+   372.02
+  ]
+ },
+ {
+  "file": "01-hole-1.jpg",
+  "original_file": "9c4e96faebe7c8f21335072221.jpg",
+  "defect_name_cn": "破洞",
+  "category_id": 1,
+  "category_name_en": "hole",
+  "yolo_class_index": 0,
+  "bbox": [
+   2205.11,
+   289.87,
+   2272.65,
+   392.1
+  ]
+ },
+ {
+  "file": "01-hole-2.jpg",
+  "original_file": "5caa6d879454d5ea1024430612.jpg",
+  "defect_name_cn": "破洞",
+  "category_id": 1,
+  "category_name_en": "hole",
+  "yolo_class_index": 0,
+  "bbox": [
+   1770.65,
+   187.64,
+   1923.99,
+   291.69
+  ]
+ },
+ {
+  "file": "01-hole-3.jpg",
+  "original_file": "d80f22539c3809680925240761.jpg",
+  "defect_name_cn": "破洞",
+  "category_id": 1,
+  "category_name_en": "hole",
+  "yolo_class_index": 0,
+  "bbox": [
+   1507.82,
+   163.91,
+   1588.26,
+   277.09
+  ]
+ },
+ {
+  "file": "01-hole-4.jpg",
+  "original_file": "e7b165edb004f0c31613190843.jpg",
+  "defect_name_cn": "破洞",
+  "category_id": 1,
+  "category_name_en": "hole",
+  "yolo_class_index": 0,
+  "bbox": [
+   1257.68,
+   395.75,
+   1338.0,
+   689.65
+  ]
+ },
+ {
+  "file": "01-hole-4.jpg",
+  "original_file": "e7b165edb004f0c31613190843.jpg",
+  "defect_name_cn": "破洞",
+  "category_id": 1,
+  "category_name_en": "hole",
+  "yolo_class_index": 0,
+  "bbox": [
+   1702.71,
+   678.7,
+   1723.16,
+   731.64
+  ]
+ },
+ {
+  "file": "01-hole-5.jpg",
+  "original_file": "fb92316080c47b821635306791.jpg",
+  "defect_name_cn": "破洞",
+  "category_id": 1,
+  "category_name_en": "hole",
+  "yolo_class_index": 0,
+  "bbox": [
+   1785.2,
+   227.8,
+   1858.2,
+   399.4
+  ]
+ },
+ {
+  "file": "01-hole-6.jpg",
+  "original_file": "a9d6f0ab810860ab0816448454.jpg",
+  "defect_name_cn": "破洞",
+  "category_id": 1,
+  "category_name_en": "hole",
+  "yolo_class_index": 0,
+  "bbox": [
+   1783.42,
+   472.42,
+   1852.79,
+   581.95
+  ]
+ },
+ {
+  "file": "02-stain-1.jpg",
+  "original_file": "c00a2cc670e732c11418533955.jpg",
+  "defect_name_cn": "油渍/水渍/污渍",
+  "category_id": 2,
+  "category_name_en": "stain",
+  "yolo_class_index": 1,
+  "bbox": [
+   611.46,
+   306.3,
+   1504.16,
+   992.68
+  ]
+ },
+ {
+  "file": "02-stain-1.jpg",
+  "original_file": "c00a2cc670e732c11418533955.jpg",
+  "defect_name_cn": "油渍/水渍/污渍",
+  "category_id": 2,
+  "category_name_en": "stain",
+  "yolo_class_index": 1,
+  "bbox": [
+   1469.44,
+   3.27,
+   2438.77,
+   990.86
+  ]
+ },
+ {
+  "file": "02-stain-2.jpg",
+  "original_file": "4fea07996e8a82761633163845.jpg",
+  "defect_name_cn": "油渍/水渍/污渍",
+  "category_id": 2,
+  "category_name_en": "stain",
+  "yolo_class_index": 1,
+  "bbox": [
+   76.6,
+   52.32,
+   921.98,
+   994.47
+  ]
+ },
+ {
+  "file": "02-stain-3.jpg",
+  "original_file": "dc122999636e0f391640532985.jpg",
+  "defect_name_cn": "油渍/水渍/污渍",
+  "category_id": 2,
+  "category_name_en": "stain",
+  "yolo_class_index": 1,
+  "bbox": [
+   14.53,
+   163.91,
+   960.13,
+   1000.0
+  ]
+ },
+ {
+  "file": "02-stain-4.jpg",
+  "original_file": "9cff9bfa839ec33c1632258705.jpg",
+  "defect_name_cn": "油渍/水渍/污渍",
+  "category_id": 2,
+  "category_name_en": "stain",
+  "yolo_class_index": 1,
+  "bbox": [
+   262.8,
+   120.09,
+   1046.06,
+   991.51
+  ]
+ },
+ {
+  "file": "02-stain-5.jpg",
+  "original_file": "727e170caae79e521632542515.jpg",
+  "defect_name_cn": "油渍/水渍/污渍",
+  "category_id": 2,
+  "category_name_en": "stain",
+  "yolo_class_index": 1,
+  "bbox": [
+   127.71,
+   198.59,
+   900.44,
+   998.15
+  ]
+ },
+ {
+  "file": "02-stain-6.jpg",
+  "original_file": "5e3add8322246c9d1216535106.jpg",
+  "defect_name_cn": "油渍/水渍/污渍",
+  "category_id": 2,
+  "category_name_en": "stain",
+  "yolo_class_index": 1,
+  "bbox": [
+   359.55,
+   1.45,
+   1100.7,
+   995.09
+  ]
+ },
+ {
+  "file": "02-stain-6.jpg",
+  "original_file": "5e3add8322246c9d1216535106.jpg",
+  "defect_name_cn": "油渍/水渍/污渍",
+  "category_id": 2,
+  "category_name_en": "stain",
+  "yolo_class_index": 1,
+  "bbox": [
+   52.86,
+   236.93,
+   281.05,
+   549.09
+  ]
+ },
+ {
+  "file": "02-stain-6.jpg",
+  "original_file": "5e3add8322246c9d1216535106.jpg",
+  "defect_name_cn": "油渍/水渍/污渍",
+  "category_id": 2,
+  "category_name_en": "stain",
+  "yolo_class_index": 1,
+  "bbox": [
+   21.83,
+   841.16,
+   350.42,
+   996.33
+  ]
+ },
+ {
+  "file": "03-three-silk-1.jpg",
+  "original_file": "e6a32a0be57e9bb20827443744.jpg",
+  "defect_name_cn": "三丝",
+  "category_id": 3,
+  "category_name_en": "three-silk",
+  "yolo_class_index": 2,
+  "bbox": [
+   929.1,
+   384.79,
+   978.39,
+   996.33
+  ]
+ },
+ {
+  "file": "03-three-silk-2.jpg",
+  "original_file": "0b4b212f20873a230827443483.jpg",
+  "defect_name_cn": "三丝",
+  "category_id": 3,
+  "category_name_en": "three-silk",
+  "yolo_class_index": 2,
+  "bbox": [
+   295.65,
+   634.88,
+   332.16,
+   998.15
+  ]
+ },
+ {
+  "file": "03-three-silk-2.jpg",
+  "original_file": "0b4b212f20873a230827443483.jpg",
+  "defect_name_cn": "三丝",
+  "category_id": 3,
+  "category_name_en": "three-silk",
+  "yolo_class_index": 2,
+  "bbox": [
+   898.06,
+   585.6,
+   927.27,
+   872.2
+  ]
+ },
+ {
+  "file": "03-three-silk-3.jpg",
+  "original_file": "6acadef1439400cd1228417562.jpg",
+  "defect_name_cn": "三丝",
+  "category_id": 3,
+  "category_name_en": "three-silk",
+  "yolo_class_index": 2,
+  "bbox": [
+   1021.08,
+   133.06,
+   1053.11,
+   632.24
+  ]
+ },
+ {
+  "file": "04-knot-1.jpg",
+  "original_file": "b19802952dc0e6bc1514257293.jpg",
+  "defect_name_cn": "结头",
+  "category_id": 4,
+  "category_name_en": "knot",
+  "yolo_class_index": 3,
+  "bbox": [
+   2046.29,
+   152.96,
+   2444.25,
+   664.1
+  ]
+ },
+ {
+  "file": "04-knot-2.jpg",
+  "original_file": "a1665cb26bd823a60846396521.jpg",
+  "defect_name_cn": "结头",
+  "category_id": 4,
+  "category_name_en": "knot",
+  "yolo_class_index": 3,
+  "bbox": [
+   1891.13,
+   435.91,
+   2342.02,
+   830.21
+  ]
+ },
+ {
+  "file": "04-knot-3.jpg",
+  "original_file": "e68cf6fdabe8889a1457580325.jpg",
+  "defect_name_cn": "结头",
+  "category_id": 4,
+  "category_name_en": "knot",
+  "yolo_class_index": 3,
+  "bbox": [
+   1303.32,
+   477.89,
+   1889.3,
+   839.34
+  ]
+ },
+ {
+  "file": "05-flower-board-skip-1.jpg",
+  "original_file": "62c27c3d34d0ee301116506842.jpg",
+  "defect_name_cn": "花板跳",
+  "category_id": 5,
+  "category_name_en": "flower-board-skip",
+  "yolo_class_index": 4,
+  "bbox": [
+   3.58,
+   125.56,
+   2444.14,
+   472.41
+  ]
+ },
+ {
+  "file": "05-flower-board-skip-1.jpg",
+  "original_file": "62c27c3d34d0ee301116506842.jpg",
+  "defect_name_cn": "花板跳",
+  "category_id": 5,
+  "category_name_en": "flower-board-skip",
+  "yolo_class_index": 4,
+  "bbox": [
+   3.58,
+   299.01,
+   2445.15,
+   748.59
+  ]
+ },
+ {
+  "file": "05-flower-board-skip-2.jpg",
+  "original_file": "81c9a8236c97731b0839508924.jpg",
+  "defect_name_cn": "花板跳",
+  "category_id": 5,
+  "category_name_en": "flower-board-skip",
+  "yolo_class_index": 4,
+  "bbox": [
+   7.23,
+   319.09,
+   2446.0,
+   676.37
+  ]
+ },
+ {
+  "file": "05-flower-board-skip-3.jpg",
+  "original_file": "9a49f25c5d9b6e390840112792.jpg",
+  "defect_name_cn": "花板跳",
+  "category_id": 5,
+  "category_name_en": "flower-board-skip",
+  "yolo_class_index": 4,
+  "bbox": [
+   14.53,
+   401.22,
+   2425.99,
+   749.89
+  ]
+ },
+ {
+  "file": "06-hundred-feet-1.jpg",
+  "original_file": "704f3f2f3044ec9c1407511874.jpg",
+  "defect_name_cn": "百脚",
+  "category_id": 6,
+  "category_name_en": "hundred-feet",
+  "yolo_class_index": 5,
+  "bbox": [
+   10.88,
+   247.87,
+   2440.6,
+   566.67
+  ]
+ },
+ {
+  "file": "06-hundred-feet-2.jpg",
+  "original_file": "fa5420692008e8860850073014.jpg",
+  "defect_name_cn": "百脚",
+  "category_id": 6,
+  "category_name_en": "hundred-feet",
+  "yolo_class_index": 5,
+  "bbox": [
+   7.23,
+   585.6,
+   2439.23,
+   876.42
+  ]
+ },
+ {
+  "file": "06-hundred-feet-3.jpg",
+  "original_file": "134e0d6f3659f4b91441014464.jpg",
+  "defect_name_cn": "百脚",
+  "category_id": 6,
+  "category_name_en": "hundred-feet",
+  "yolo_class_index": 5,
+  "bbox": [
+   7.23,
+   258.84,
+   2442.43,
+   545.44
+  ]
+ },
+ {
+  "file": "07-hairball-1.jpg",
+  "original_file": "f9cb5256a61c82be1023238443.jpg",
+  "defect_name_cn": "毛粒",
+  "category_id": 7,
+  "category_name_en": "hairball",
+  "yolo_class_index": 6,
+  "bbox": [
+   2352.97,
+   98.19,
+   2411.39,
+   156.61
+  ]
+ },
+ {
+  "file": "07-hairball-2.jpg",
+  "original_file": "f7b09b9ddf80919a0926336513.jpg",
+  "defect_name_cn": "毛粒",
+  "category_id": 7,
+  "category_name_en": "hairball",
+  "yolo_class_index": 6,
+  "bbox": [
+   1182.84,
+   98.19,
+   1266.81,
+   154.78
+  ]
+ },
+ {
+  "file": "07-hairball-3.jpg",
+  "original_file": "2bc2893eb488fd4b1238218114.jpg",
+  "defect_name_cn": "毛粒",
+  "category_id": 7,
+  "category_name_en": "hairball",
+  "yolo_class_index": 6,
+  "bbox": [
+   722.82,
+   231.45,
+   779.41,
+   291.69
+  ]
+ },
+ {
+  "file": "08-coarse-warp-1.jpg",
+  "original_file": "fa2520c6d754e78a1025464474.jpg",
+  "defect_name_cn": "粗经",
+  "category_id": 8,
+  "category_name_en": "coarse-warp",
+  "yolo_class_index": 7,
+  "bbox": [
+   1286.89,
+   6.92,
+   1319.75,
+   355.59
+  ]
+ },
+ {
+  "file": "08-coarse-warp-1.jpg",
+  "original_file": "fa2520c6d754e78a1025464474.jpg",
+  "defect_name_cn": "粗经",
+  "category_id": 8,
+  "category_name_en": "coarse-warp",
+  "yolo_class_index": 7,
+  "bbox": [
+   876.16,
+   3.27,
+   925.45,
+   477.9
+  ]
+ },
+ {
+  "file": "08-coarse-warp-1.jpg",
+  "original_file": "fa2520c6d754e78a1025464474.jpg",
+  "defect_name_cn": "粗经",
+  "category_id": 8,
+  "category_name_en": "coarse-warp",
+  "yolo_class_index": 7,
+  "bbox": [
+   952.86,
+   0,
+   1103.63,
+   994.51
+  ]
+ },
+ {
+  "file": "08-coarse-warp-2.jpg",
+  "original_file": "de1b8b023ef699451427527342.jpg",
+  "defect_name_cn": "粗经",
+  "category_id": 8,
+  "category_name_en": "coarse-warp",
+  "yolo_class_index": 7,
+  "bbox": [
+   1944.07,
+   3.27,
+   2000.66,
+   998.16
+  ]
+ },
+ {
+  "file": "08-coarse-warp-3.jpg",
+  "original_file": "f92a14b0ec007e961548463492.jpg",
+  "defect_name_cn": "粗经",
+  "category_id": 8,
+  "category_name_en": "coarse-warp",
+  "yolo_class_index": 7,
+  "bbox": [
+   1712.17,
+   10.57,
+   1768.68,
+   994.51
+  ]
+ },
+ {
+  "file": "09-loose-warp-1.jpg",
+  "original_file": "7e365912856565fd0935111713.jpg",
+  "defect_name_cn": "松经",
+  "category_id": 9,
+  "category_name_en": "loose-warp",
+  "yolo_class_index": 8,
+  "bbox": [
+   1913.03,
+   1.44,
+   2060.89,
+   941.56
+  ]
+ },
+ {
+  "file": "09-loose-warp-2.jpg",
+  "original_file": "41fdb708246a5dd00847584183.jpg",
+  "defect_name_cn": "松经",
+  "category_id": 9,
+  "category_name_en": "loose-warp",
+  "yolo_class_index": 8,
+  "bbox": [
+   2046.29,
+   3.27,
+   2192.33,
+   556.39
+  ]
+ },
+ {
+  "file": "09-loose-warp-3.jpg",
+  "original_file": "bae9d2cfb5f781c91223286183.jpg",
+  "defect_name_cn": "松经",
+  "category_id": 9,
+  "category_name_en": "loose-warp",
+  "yolo_class_index": 8,
+  "bbox": [
+   660.72,
+   1.45,
+   793.79,
+   864.32
+  ]
+ },
+ {
+  "file": "10-broken-warp-1.jpg",
+  "original_file": "62c4437023a894ea1210373182.jpg",
+  "defect_name_cn": "断经",
+  "category_id": 10,
+  "category_name_en": "broken-warp",
+  "yolo_class_index": 9,
+  "bbox": [
+   576.78,
+   1.44,
+   1624.61,
+   711.55
+  ]
+ },
+ {
+  "file": "10-broken-warp-2.jpg",
+  "original_file": "8645bf72550ba7c21449215495.jpg",
+  "defect_name_cn": "断经",
+  "category_id": 10,
+  "category_name_en": "broken-warp",
+  "yolo_class_index": 9,
+  "bbox": [
+   483.68,
+   98.19,
+   1153.63,
+   720.68
+  ]
+ },
+ {
+  "file": "10-broken-warp-3.jpg",
+  "original_file": "592760b95d5211b21509030854.jpg",
+  "defect_name_cn": "断经",
+  "category_id": 10,
+  "category_name_en": "broken-warp",
+  "yolo_class_index": 9,
+  "bbox": [
+   48.23,
+   112.13,
+   635.68,
+   550.39
+  ]
+ },
+ {
+  "file": "11-hanging-warp-1.jpg",
+  "original_file": "be73136ef3d33eb50935172443.jpg",
+  "defect_name_cn": "吊经",
+  "category_id": 11,
+  "category_name_en": "hanging-warp",
+  "yolo_class_index": 10,
+  "bbox": [
+   27.31,
+   1.44,
+   200.73,
+   996.33
+  ]
+ },
+ {
+  "file": "11-hanging-warp-2.jpg",
+  "original_file": "bf9865d4ffa036861051067731.jpg",
+  "defect_name_cn": "吊经",
+  "category_id": 11,
+  "category_name_en": "hanging-warp",
+  "yolo_class_index": 10,
+  "bbox": [
+   2221.54,
+   56.21,
+   2329.24,
+   658.62
+  ]
+ },
+ {
+  "file": "11-hanging-warp-3.jpg",
+  "original_file": "a13a2e640ed7379e1300085586.jpg",
+  "defect_name_cn": "吊经",
+  "category_id": 11,
+  "category_name_en": "hanging-warp",
+  "yolo_class_index": 10,
+  "bbox": [
+   306.64,
+   8.75,
+   411.13,
+   963.95
+  ]
+ },
+ {
+  "file": "12-coarse-weft-1.jpg",
+  "original_file": "5d61f8de60d765490959322316.jpg",
+  "defect_name_cn": "粗维",
+  "category_id": 12,
+  "category_name_en": "coarse-weft",
+  "yolo_class_index": 11,
+  "bbox": [
+   0,
+   0,
+   1336.18,
+   903.19
+  ]
+ },
+ {
+  "file": "12-coarse-weft-2.jpg",
+  "original_file": "64d16a9732999fdc0943136554.jpg",
+  "defect_name_cn": "粗维",
+  "category_id": 12,
+  "category_name_en": "coarse-weft",
+  "yolo_class_index": 11,
+  "bbox": [
+   49.21,
+   218.67,
+   682.51,
+   300.45
+  ]
+ },
+ {
+  "file": "12-coarse-weft-2.jpg",
+  "original_file": "64d16a9732999fdc0943136554.jpg",
+  "defect_name_cn": "粗维",
+  "category_id": 12,
+  "category_name_en": "coarse-weft",
+  "yolo_class_index": 11,
+  "bbox": [
+   202.55,
+   151.13,
+   2283.6,
+   374.57
+  ]
+ },
+ {
+  "file": "12-coarse-weft-2.jpg",
+  "original_file": "64d16a9732999fdc0943136554.jpg",
+  "defect_name_cn": "粗维",
+  "category_id": 12,
+  "category_name_en": "coarse-weft",
+  "yolo_class_index": 11,
+  "bbox": [
+   246.37,
+   583.77,
+   1664.77,
+   741.89
+  ]
+ },
+ {
+  "file": "12-coarse-weft-3.jpg",
+  "original_file": "d4c29efae096fabf1015237254.jpg",
+  "defect_name_cn": "粗维",
+  "category_id": 12,
+  "category_name_en": "coarse-weft",
+  "yolo_class_index": 11,
+  "bbox": [
+   1091.57,
+   552.78,
+   2438.78,
+   747.96
+  ]
+ },
+ {
+  "file": "13-weft-shrink-1.jpg",
+  "original_file": "51b8b30bb40e7fff1019259294.jpg",
+  "defect_name_cn": "纬缩",
+  "category_id": 13,
+  "category_name_en": "weft-shrink",
+  "yolo_class_index": 12,
+  "bbox": [
+   1115.3,
+   5.09,
+   2440.42,
+   996.33
+  ]
+ },
+ {
+  "file": "13-weft-shrink-2.jpg",
+  "original_file": "f611afc1b397f2ad1019301954.jpg",
+  "defect_name_cn": "纬缩",
+  "category_id": 13,
+  "category_name_en": "weft-shrink",
+  "yolo_class_index": 12,
+  "bbox": [
+   1387.29,
+   6.92,
+   2442.42,
+   996.33
+  ]
+ },
+ {
+  "file": "13-weft-shrink-3.jpg",
+  "original_file": "ea8551073f4860031019174544.jpg",
+  "defect_name_cn": "纬缩",
+  "category_id": 13,
+  "category_name_en": "weft-shrink",
+  "yolo_class_index": 12,
+  "bbox": [
+   1082.44,
+   6.92,
+   2444.25,
+   994.51
+  ]
+ },
+ {
+  "file": "14-starch-spot-1.jpg",
+  "original_file": "82346d0c15664a3d1500216721.jpg",
+  "defect_name_cn": "浆斑",
+  "category_id": 14,
+  "category_name_en": "starch-spot",
+  "yolo_class_index": 13,
+  "bbox": [
+   1142.68,
+   156.61,
+   2438.77,
+   990.86
+  ]
+ },
+ {
+  "file": "14-starch-spot-2.jpg",
+  "original_file": "36d9507a26b1022a0922206072.jpg",
+  "defect_name_cn": "浆斑",
+  "category_id": 14,
+  "category_name_en": "starch-spot",
+  "yolo_class_index": 13,
+  "bbox": [
+   135.01,
+   158.43,
+   1487.69,
+   945.21
+  ]
+ },
+ {
+  "file": "14-starch-spot-3.jpg",
+  "original_file": "b9a1ef0044adb8010801495113.jpg",
+  "defect_name_cn": "浆斑",
+  "category_id": 14,
+  "category_name_en": "starch-spot",
+  "yolo_class_index": 13,
+  "bbox": [
+   9.05,
+   242.41,
+   887.11,
+   994.51
+  ]
+ },
+ {
+  "file": "15-warping-knot-1.jpg",
+  "original_file": "4c07795e946fd94a1204402223.jpg",
+  "defect_name_cn": "整经结",
+  "category_id": 15,
+  "category_name_en": "warping-knot",
+  "yolo_class_index": 14,
+  "bbox": [
+   0,
+   0,
+   2428.66,
+   330.44
+  ]
+ },
+ {
+  "file": "15-warping-knot-2.jpg",
+  "original_file": "c88a67516feb84091350228284.jpg",
+  "defect_name_cn": "整经结",
+  "category_id": 15,
+  "category_name_en": "warping-knot",
+  "yolo_class_index": 14,
+  "bbox": [
+   8.83,
+   88.25,
+   144.6,
+   306.99
+  ]
+ },
+ {
+  "file": "15-warping-knot-3.jpg",
+  "original_file": "c3cc0bd76061e44e1610256042.jpg",
+  "defect_name_cn": "整经结",
+  "category_id": 15,
+  "category_name_en": "warping-knot",
+  "yolo_class_index": 14,
+  "bbox": [
+   2064.55,
+   70.81,
+   2108.36,
+   140.18
+  ]
+ },
+ {
+  "file": "15-warping-knot-3.jpg",
+  "original_file": "c3cc0bd76061e44e1610256042.jpg",
+  "defect_name_cn": "整经结",
+  "category_id": 15,
+  "category_name_en": "warping-knot",
+  "yolo_class_index": 14,
+  "bbox": [
+   2150.35,
+   94.54,
+   2216.07,
+   253.36
+  ]
+ },
+ {
+  "file": "15-warping-knot-3.jpg",
+  "original_file": "c3cc0bd76061e44e1610256042.jpg",
+  "defect_name_cn": "整经结",
+  "category_id": 15,
+  "category_name_en": "warping-knot",
+  "yolo_class_index": 14,
+  "bbox": [
+   2088.28,
+   384.79,
+   2216.06,
+   609.32
+  ]
+ },
+ {
+  "file": "16-star-skip-1.jpg",
+  "original_file": "d88420e80acf36f41025005885.jpg",
+  "defect_name_cn": "星跳/跳花",
+  "category_id": 16,
+  "category_name_en": "star-skip",
+  "yolo_class_index": 15,
+  "bbox": [
+   845.13,
+   0,
+   1607.01,
+   995.24
+  ]
+ },
+ {
+  "file": "16-star-skip-2.jpg",
+  "original_file": "ee95b576a71bdb401317448135.jpg",
+  "defect_name_cn": "星跳/跳花",
+  "category_id": 16,
+  "category_name_en": "star-skip",
+  "yolo_class_index": 15,
+  "bbox": [
+   1022.2,
+   1.44,
+   1431.11,
+   999.98
+  ]
+ },
+ {
+  "file": "16-star-skip-3.jpg",
+  "original_file": "e97d3144932b829d1445011901.jpg",
+  "defect_name_cn": "星跳/跳花",
+  "category_id": 16,
+  "category_name_en": "star-skip",
+  "yolo_class_index": 15,
+  "bbox": [
+   1312.45,
+   162.08,
+   1661.12,
+   998.15
+  ]
+ },
+ {
+  "file": "17-broken-spandex-1.jpg",
+  "original_file": "ac931f2fd96ad1a50907193852.jpg",
+  "defect_name_cn": "断氨纶",
+  "category_id": 17,
+  "category_name_en": "broken-spandex",
+  "yolo_class_index": 16,
+  "bbox": [
+   1628.26,
+   397.57,
+   1728.66,
+   485.19
+  ]
+ },
+ {
+  "file": "17-broken-spandex-2.jpg",
+  "original_file": "5436b1d3b96c83921204229693.jpg",
+  "defect_name_cn": "断氨纶",
+  "category_id": 17,
+  "category_name_en": "broken-spandex",
+  "yolo_class_index": 16,
+  "bbox": [
+   1761.52,
+   892.28,
+   1847.32,
+   967.12
+  ]
+ },
+ {
+  "file": "17-broken-spandex-3.jpg",
+  "original_file": "501dce80b4a963111033394861.jpg",
+  "defect_name_cn": "断氨纶",
+  "category_id": 17,
+  "category_name_en": "broken-spandex",
+  "yolo_class_index": 16,
+  "bbox": [
+   2162.39,
+   421.4,
+   2231.78,
+   488.02
+  ]
+ },
+ {
+  "file": "18-density-band-1.jpg",
+  "original_file": "759abbb1e1e412201456425234.jpg",
+  "defect_name_cn": "浪纹档/稀密档/色差档",
+  "category_id": 18,
+  "category_name_en": "density-band",
+  "yolo_class_index": 17,
+  "bbox": [
+   9.05,
+   129.23,
+   1013.07,
+   996.33
+  ]
+ },
+ {
+  "file": "18-density-band-2.jpg",
+  "original_file": "75d919a69c5f27131413041074.jpg",
+  "defect_name_cn": "浪纹档/稀密档/色差档",
+  "category_id": 18,
+  "category_name_en": "density-band",
+  "yolo_class_index": 17,
+  "bbox": [
+   332.83,
+   403.31,
+   2440.26,
+   995.02
+  ]
+ },
+ {
+  "file": "18-density-band-3.jpg",
+  "original_file": "131e588b6dac26b01023238985.jpg",
+  "defect_name_cn": "浪纹档/稀密档/色差档",
+  "category_id": 18,
+  "category_name_en": "density-band",
+  "yolo_class_index": 17,
+  "bbox": [
+   5.4,
+   173.04,
+   2438.77,
+   760.85
+  ]
+ },
+ {
+  "file": "19-abrasion-mark-1.jpg",
+  "original_file": "53c3fadd6226f13f1213562082.jpg",
+  "defect_name_cn": "轧痕/磨痕/修痕/烧毛痕",
+  "category_id": 19,
+  "category_name_en": "abrasion-mark",
+  "yolo_class_index": 18,
+  "bbox": [
+   12.7,
+   1.44,
+   1440.23,
+   996.33
+  ]
+ },
+ {
+  "file": "19-abrasion-mark-2.jpg",
+  "original_file": "dc1316943921980a1216393135.jpg",
+  "defect_name_cn": "轧痕/磨痕/修痕/烧毛痕",
+  "category_id": 19,
+  "category_name_en": "abrasion-mark",
+  "yolo_class_index": 18,
+  "bbox": [
+   1962.31,
+   488.85,
+   2446.0,
+   843.4
+  ]
+ },
+ {
+  "file": "19-abrasion-mark-2.jpg",
+  "original_file": "dc1316943921980a1216393135.jpg",
+  "defect_name_cn": "轧痕/磨痕/修痕/烧毛痕",
+  "category_id": 19,
+  "category_name_en": "abrasion-mark",
+  "yolo_class_index": 18,
+  "bbox": [
+   1.75,
+   0,
+   943.0,
+   996.6
+  ]
+ },
+ {
+  "file": "19-abrasion-mark-3.jpg",
+  "original_file": "093c865dd1f7851d1214590646.jpg",
+  "defect_name_cn": "轧痕/磨痕/修痕/烧毛痕",
+  "category_id": 19,
+  "category_name_en": "abrasion-mark",
+  "yolo_class_index": 18,
+  "bbox": [
+   10.88,
+   1.44,
+   949.18,
+   994.5
+  ]
+ },
+ {
+  "file": "20-misc-weave-1.jpg",
+  "original_file": "ec8c4333d9e65c2b0949016821.jpg",
+  "defect_name_cn": "死皱/云织/双经/双纬/筘路/跳纱/纬纱不良",
+  "category_id": 20,
+  "category_name_en": "misc-weave",
+  "yolo_class_index": 19,
+  "bbox": [
+   354.07,
+   313.6,
+   2445.65,
+   998.16
+  ]
+ },
+ {
+  "file": "20-misc-weave-2.jpg",
+  "original_file": "2fff485b3e37e9e90949017724.jpg",
+  "defect_name_cn": "死皱/云织/双经/双纬/筘路/跳纱/纬纱不良",
+  "category_id": 20,
+  "category_name_en": "misc-weave",
+  "yolo_class_index": 19,
+  "bbox": [
+   273.75,
+   0,
+   1761.52,
+   546.78
+  ]
+ },
+ {
+  "file": "20-misc-weave-3.jpg",
+  "original_file": "f5a1c1b06f8f77610949017995.jpg",
+  "defect_name_cn": "死皱/云织/双经/双纬/筘路/跳纱/纬纱不良",
+  "category_id": 20,
+  "category_name_en": "misc-weave",
+  "yolo_class_index": 19,
+  "bbox": [
+   71.12,
+   833.86,
+   547.57,
+   996.33
+  ]
+ },
+ {
+  "file": "20-misc-weave-3.jpg",
+  "original_file": "f5a1c1b06f8f77610949017995.jpg",
+  "defect_name_cn": "死皱/云织/双经/双纬/筘路/跳纱/纬纱不良",
+  "category_id": 20,
+  "category_name_en": "misc-weave",
+  "yolo_class_index": 19,
+  "bbox": [
+   655.28,
+   494.32,
+   2120.67,
+   999.98
+  ]
+ }
+]

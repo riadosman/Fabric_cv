@@ -1,0 +1,126 @@
+{
+  "brand_model": "YOLO11m tiled",
+  "provider": "mock",
+  "classes": [
+    {
+      "id": 1,
+      "name": "hole",
+      "color": "#1f77b4",
+      "description": "An opening where yarns are broken or missing, from pinholes to tears several centimetres across."
+    },
+    {
+      "id": 2,
+      "name": "stain",
+      "color": "#ff7f0e",
+      "description": "Water, oil or dirt marks picked up in processing: discoloured patches with soft edges."
+    },
+    {
+      "id": 3,
+      "name": "three-silk",
+      "color": "#2ca02c",
+      "description": "Stray extra yarn woven into the face, showing as a short raised line."
+    },
+    {
+      "id": 4,
+      "name": "knot",
+      "color": "#d62728",
+      "description": "A yarn knot or tied end sitting on the face of the fabric."
+    },
+    {
+      "id": 5,
+      "name": "flower-board-skip",
+      "color": "#9467bd",
+      "description": "A pattern-board skip: yarns float over the wrong ends and break the weave locally."
+    },
+    {
+      "id": 6,
+      "name": "hundred-feet",
+      "color": "#8c564b",
+      "description": "A row of repeated short floats, usually caused by a shedding fault."
+    },
+    {
+      "id": 7,
+      "name": "hairball",
+      "color": "#e377c2",
+      "description": "Small fibre lumps or slubs tangled into the yarn."
+    },
+    {
+      "id": 8,
+      "name": "coarse-warp",
+      "color": "#7f7f7f",
+      "description": "A warp end thicker than its neighbours, forming a lengthwise line."
+    },
+    {
+      "id": 9,
+      "name": "loose-warp",
+      "color": "#bcbd22",
+      "description": "A slack warp end that puckers or floats along the length."
+    },
+    {
+      "id": 10,
+      "name": "broken-warp",
+      "color": "#17becf",
+      "description": "A missing warp end that leaves a thin lengthwise gap or line."
+    },
+    {
+      "id": 11,
+      "name": "hanging-warp",
+      "color": "#aec7e8",
+      "description": "A tight warp end that pulls the weave into a taut lengthwise streak."
+    },
+    {
+      "id": 12,
+      "name": "coarse-weft",
+      "color": "#ffbb78",
+      "description": "A thick weft pick running across the width."
+    },
+    {
+      "id": 13,
+      "name": "weft-shrink",
+      "color": "#98df8a",
+      "description": "Weft snarls or crimps where a pick has curled back on itself."
+    },
+    {
+      "id": 14,
+      "name": "starch-spot",
+      "color": "#ff9896",
+      "description": "Sizing or starch residue: a glossy, stiff spot."
+    },
+    {
+      "id": 15,
+      "name": "warping-knot",
+      "color": "#c5b0d5",
+      "description": "A knot from the warping stage, usually larger and harder than a weaving knot."
+    },
+    {
+      "id": 16,
+      "name": "star-skip",
+      "color": "#c49c94",
+      "description": "Scattered single-yarn floats that skip over the weave."
+    },
+    {
+      "id": 17,
+      "name": "broken-spandex",
+      "color": "#f7b6d2",
+      "description": "A broken elastane core yarn causing a local pucker or shiny line."
+    },
+    {
+      "id": 18,
+      "name": "density-band",
+      "color": "#c7c7c7",
+      "description": "A band across the width where pick density or shade changes: thin, thick or wavy places."
+    },
+    {
+      "id": 19,
+      "name": "abrasion-mark",
+      "color": "#dbdb8d",
+      "description": "Abrasion, roller, repair or singeing marks on the surface."
+    },
+    {
+      "id": 20,
+      "name": "misc-weave",
+      "color": "#9edae5",
+      "description": "Other weave faults such as dead creases, cloudy weave, double picks and reed marks."
+    }
+  ]
+}

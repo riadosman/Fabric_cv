@@ -1,0 +1,8 @@
+{
+  "grade_a_max": 20.0,
+  "grade_b_max": 40.0,
+  "max_points_per_yard": 4,
+  "min_score": 0.20,
+  "min_grading_m": 3.0,
+  "alert_min_points": 4
+}

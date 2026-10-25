@@ -1,0 +1,119 @@
+{
+  "fps": 30,
+  "duration_s": 20.0,
+  "speed_m_min": 45,
+  "mm_per_px": 0.7,
+  "width_m": 1.6,
+  "roll_length_m": 15.0,
+  "rules": {
+    "grade_a_max": 20,
+    "grade_b_max": 40
+  },
+  "defects": [
+    {
+      "id": 1,
+      "t": 4.4,
+      "metre": 3.3,
+      "class_id": 1,
+      "class_name": "hole",
+      "score": 0.89,
+      "length_mm": 22.0,
+      "points": 1,
+      "x_m": 0.7
+    },
+    {
+      "id": 2,
+      "t": 6.8,
+      "metre": 5.1,
+      "class_id": 2,
+      "class_name": "stain",
+      "score": 0.82,
+      "length_mm": 120.0,
+      "points": 2,
+      "x_m": 1.1
+    },
+    {
+      "id": 3,
+      "t": 8.9,
+      "metre": 6.68,
+      "class_id": 4,
+      "class_name": "knot",
+      "score": 0.7,
+      "length_mm": 8.0,
+      "points": 1,
+      "x_m": 0.36
+    },
+    {
+      "id": 4,
+      "t": 10.6,
+      "metre": 7.95,
+      "class_id": 10,
+      "class_name": "broken-warp",
+      "score": 0.76,
+      "length_mm": 240.0,
+      "points": 4,
+      "x_m": 1.32
+    },
+    {
+      "id": 5,
+      "t": 12.5,
+      "metre": 9.38,
+      "class_id": 14,
+      "class_name": "starch-spot",
+      "score": 0.64,
+      "length_mm": 35.0,
+      "points": 1,
+      "x_m": 0.52
+    },
+    {
+      "id": 6,
+      "t": 14.1,
+      "metre": 10.57,
+      "class_id": 19,
+      "class_name": "abrasion-mark",
+      "score": 0.6,
+      "length_mm": 160.0,
+      "points": 3,
+      "x_m": 0.95
+    },
+    {
+      "id": 7,
+      "t": 15.9,
+      "metre": 11.93,
+      "class_id": 7,
+      "class_name": "hairball",
+      "score": 0.55,
+      "length_mm": 7.0,
+      "points": 1,
+      "x_m": 1.44
+    },
+    {
+      "id": 8,
+      "t": 17.6,
+      "metre": 13.2,
+      "class_id": 18,
+      "class_name": "density-band",
+      "score": 0.7,
+      "length_mm": 1580.0,
+      "points": 4,
+      "x_m": 0.8
+    },
+    {
+      "id": 9,
+      "t": 19.0,
+      "metre": 14.25,
+      "class_id": 4,
+      "class_name": "knot",
+      "score": 0.66,
+      "length_mm": 10.0,
+      "points": 1,
+      "x_m": 0.28
+    }
+  ],
+  "summary": {
+    "defects": 9,
+    "points": 18,
+    "points_per_100yd2": 62.7,
+    "grade": "Reject"
+  }
+}
