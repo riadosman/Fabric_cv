@@ -1,3 +1,32 @@
+## Project Background
+
+LoomSight was developed as a one-day, AI-assisted prototyping project using Claude.
+
+The objective was to explore how an existing computer vision model could be integrated into a practical fabric inspection workflow, combining model inference, image processing, business rules, and a web-based interface.
+
+The project uses an existing open-source YOLO11m model. The model was not trained from scratch as part of this project.
+
+## Data, Privacy & Licensing Notice
+
+This project uses sample images from the public Alibaba Tianchi fabric-defect dataset.
+
+Please note:
+
+- The original dataset's redistribution and usage terms have not been independently verified.
+- The licensing conditions of the model weights and their dependencies must be reviewed before redistribution or commercial deployment.
+- Public availability of a dataset does not automatically grant unrestricted rights to reuse or republish its images.
+- No claim is made that the sample data has undergone an independent privacy or data-protection audit.
+
+This repository is intended as an experimental demonstration and learning project. Before using it in a public-facing or commercial environment, verify the applicable dataset, model, and dependency licenses, and replace sample assets where necessary.
+
+## Development Approach
+
+Claude was used as an AI-assisted development tool during implementation. The project demonstrates the integration and adaptation of existing AI capabilities into a software product prototype rather than original model training.
+
+
+
+
+
 # LoomSight — fabric inspection demo
 
 Experimental marketing + live demo for AI inspection of finished fabric at the winder.
